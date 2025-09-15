@@ -1,0 +1,38 @@
+{
+  "type": "commonjs",
+  "name": "automator",
+  "version": "1.0.0",
+  "bin": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "login": "electron ./modules/electronLogin.js"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0",
+    "puppeteer": "^24.20.0",
+    "puppeteer-core": "^24.9.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "electron": "^36.2.1"
+  },
+  "pkg": {
+    "assets": [
+      "data.json",
+      "chromium/chrome-bin/**/*",
+      "modules/electronLogin.js",
+      "node_modules/puppeteer-extra-plugin-stealth/**/*",
+      "node_modules/puppeteer-extra-plugin-stealth/evasions/**/*"
+    ],
+    "targets": [
+      "node18-win-x64"
+    ],
+    "scripts": [
+      "modules/electronLogin.js"
+    ]
+  },
+  "resolutions": {
+    "puppeteer-extra-plugin-stealth": "2.11.2"
+  }
+}
